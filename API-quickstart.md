@@ -33,7 +33,7 @@
 	<td> UICollectionViewCell subclass, conforming to DTModelTransfer protocol. </td>
 	</tr>
 <tr>
-	<td><a href="https://github.com/DenHeadless/DTCollectionViewManager/wiki/API-quickstart#dtcollectionreusableview</a></td>
+	<td><a href="https://github.com/DenHeadless/DTCollectionViewManager/wiki/API-quickstart#dtcollectionreusableview">DTCollectionReusableView</a></td>
 	<td> UICollectionReusableView subclass, conforming to DTModelTransfer protocol. </td>
 	</tr>
 </table>
