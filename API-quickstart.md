@@ -16,7 +16,7 @@
 	</tr>
 	<tr>
 	<td><a href="https://github.com/DenHeadless/DTCollectionViewManager/wiki/API-quickstart#dtsectionmodel">DTSectionModel</a></td>
-	<td> Object, representing section in UICollectionView. Basically has three properties - array of objects, headerModel and footerModel.</td>
+	<td> Object, representing section in UICollectionView. Basically has array of objects and accessors to supplementary models</td>
 	</tr>
 <tr><th colspan=2 style="text-align:center;">Protocols</th></tr>
 	<tr>
