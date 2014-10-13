@@ -26,7 +26,7 @@ When using NSStringFromClass method in Swift, we get module prefixed name with t
 
 ### Storyboards
 
-When using storyboard prototype cells, you need to specifically set cell reuseIdentifier. It should be the same as your cell class name. So, if you have PostCell class, reuseIdentifier needs to be "PostCell". 
+When using storyboard prototype cells, you need to specifically set cell reuseIdentifier. It should be the same as your cell class name. So, if you have PostCell class, reuseIdentifier needs to be "PostCell". The same stands for UICollectionReusableViews aka headers and footers.
 
 ### Registering custom XIB
 
